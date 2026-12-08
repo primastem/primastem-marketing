@@ -37,7 +37,7 @@ Robot wypowiada na głos każdy krok i każde polecenie w wybranym przez was ję
 ### Już korzystają
 Terra Numerica już używa PrimaSTEM na swoich zajęciach. To francuskie centrum popularyzacji nauki w Sophia Antipolis, projekt CNRS, Inria i Université Côte d'Azur.
 
-Bez ekranu. Zaprojektowano we Francji, certyfikat CE.
+Bez ekranu. Zaprojektowano i zmontowano we Francji, certyfikat CE.
 
 *Cenę ustala dystrybutor.*
 
@@ -47,8 +47,8 @@ Wypróbuj robota przed zakupem: jego symulator działa bezpośrednio w przegląd
 
 *Drobnym drukiem, na dole:*
 Zawartość. Pilot, robot i zestaw kartonowych żetonów poleceń (NFC). Jeden zestaw jest przeznaczony dla grupy 2-4 dzieci. Kabel USB-C i ładowarka nie są dołączone, pasują dowolne standardowe.
-Dane techniczne. Robot i pilot z drewna, żetony kartonowe. Robot o średnicy 120 mm, wysokości 44 mm, 225 g. Pilot 317 x 217 x 62 mm, 760 g. Żetony 33 x 33 mm, NFC, komplet 150 g. Zestaw w pudełku około 1,9 kg. 11 podwójnych gniazd. Krok domyślnie 15 cm, regulowany pod dowolny rozmiar. Obroty od 1 do 360 stopni. Bluetooth około 5 m. Akumulator Li-Ion, ładowanie przez USB-C, około 1,5 godziny. Wiek 4-10 lat. Zaprojektowano we Francji. Certyfikat CE.
-Serwis. Pasują zwykłe pisaki, akumulator jest wymienny. Gwarancję i serwis zapewnia dystrybutor.
+Dane techniczne. Robot i pilot z drewna, żetony kartonowe. Robot o średnicy 120 mm, wysokości 44 mm, 225 g. Pilot 317 x 217 x 62 mm, 760 g. Żetony 33 x 33 mm, NFC, komplet 150 g. Zestaw w pudełku około 1,9 kg. 11 podwójnych gniazd. Krok domyślnie 15 cm, regulowany pod dowolny rozmiar. Obroty od 1 do 360 stopni. Bluetooth około 5 m. Akumulator Li-Ion, ładowanie przez USB-C, około 1,5 godziny. Wiek 4-10 lat. Zaprojektowano i zmontowano we Francji. Certyfikat CE.
+Serwis. Pasują zwykłe pisaki. Użytkownik nie może samodzielnie wymienić akumulatora. Gwarancję i serwis zapewnia dystrybutor.
 *Numer katalogowy i cenę wpisuje dystrybutor.*
 
 *[dodatkowe zdjęcia w assets/photos: 03-kit-complet, 04-console-de-commande, 05-robot-et-console, 06-robot-vue-dessus]*

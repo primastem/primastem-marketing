@@ -37,7 +37,7 @@ Ab 10: derselbe Roboter lässt sich aus Scratch programmieren.
 ### Bereits im Einsatz
 Terra Numerica setzt PrimaSTEM bereits in seinen Veranstaltungen ein. Es ist ein französisches Zentrum für Wissenschaftsvermittlung in Sophia Antipolis, ein Projekt von CNRS, Inria und Université Côte d'Azur.
 
-Ohne Bildschirm. Entwickelt in Frankreich, zertifiziert nach CE.
+Ohne Bildschirm. In Frankreich entwickelt und montiert, zertifiziert nach CE.
 
 *Den Preis legt der Distributor fest.*
 
@@ -47,8 +47,8 @@ Testen Sie den Roboter vor dem Kauf: Sein Simulator läuft direkt im Browser. Ö
 
 *In kleiner Schrift, unten:*
 Lieferumfang. Konsole, Roboter und ein Satz Befehlskarten aus Pappe (NFC). Ein Set ist für eine Gruppe von 2-4 Kindern ausgelegt. USB-C-Kabel und Ladegerät sind nicht enthalten, jedes handelsübliche passt.
-Technische Daten. Roboter und Konsole aus Holz, Karten aus Pappe. Roboter 120 mm im Durchmesser, 44 mm hoch, 225 g. Konsole 317 x 217 x 62 mm, 760 g. Karten 33 x 33 mm, NFC, kompletter Satz 150 g. Set im Karton etwa 1,9 kg. 11 Doppelslots. Schrittweite voreingestellt 15 cm, auf jede Größe einstellbar. Drehungen von 1 bis 360 Grad. Bluetooth etwa 5 m. Li-Ion-Akku, Laden über USB-C, etwa 1,5 Stunden. Alter 4-10 Jahre. Entwickelt in Frankreich. Zertifiziert nach CE.
-Service. Es passen gewöhnliche Filzstifte, der Akku ist wechselbar. Garantie und Service stellt der Distributor sicher.
+Technische Daten. Roboter und Konsole aus Holz, Karten aus Pappe. Roboter 120 mm im Durchmesser, 44 mm hoch, 225 g. Konsole 317 x 217 x 62 mm, 760 g. Karten 33 x 33 mm, NFC, kompletter Satz 150 g. Set im Karton etwa 1,9 kg. 11 Doppelslots. Schrittweite voreingestellt 15 cm, auf jede Größe einstellbar. Drehungen von 1 bis 360 Grad. Bluetooth etwa 5 m. Li-Ion-Akku, Laden über USB-C, etwa 1,5 Stunden. Alter 4-10 Jahre. In Frankreich entwickelt und montiert. Zertifiziert nach CE.
+Service. Es passen gewöhnliche Filzstifte. Der Akku ist vom Benutzer nicht austauschbar. Garantie und Service stellt der Distributor sicher.
 *Artikelnummer und Preis legt der Distributor fest.*
 
 *[Weitere Fotos in assets/photos: 03-kit-complet, 04-console-de-commande, 05-robot-et-console, 06-robot-vue-dessus]*

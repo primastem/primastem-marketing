@@ -37,7 +37,7 @@ Le robot annonce à voix haute chaque pas et chaque commande, dans la langue de 
 ### Déjà adopté
 Terra Numerica utilise déjà PrimaSTEM dans ses ateliers. C'est un centre français de médiation scientifique à Sophia Antipolis, projet du CNRS, d'Inria et de l'Université Côte d'Azur.
 
-Sans écran. Conçu en France, certification CE.
+Sans écran. Conçu et assemblé en France, certification CE.
 
 *Le prix est fixé par le distributeur.*
 
@@ -47,8 +47,8 @@ Essayez le robot avant de l'acheter : son simulateur fonctionne directement dans
 
 *En petits caractères, en bas :*
 Contenu. Une télécommande, un robot et un jeu de jetons de commande en carton (NFC). Un kit est prévu pour un groupe de 2 à 4 enfants. Le câble USB-C et le chargeur ne sont pas inclus, n'importe quels modèles standard conviennent.
-Caractéristiques. Robot et télécommande en bois, jetons en carton. Robot de 120 mm de diamètre, 44 mm de hauteur, 225 g. Télécommande 317 x 217 x 62 mm, 760 g. Jetons 33 x 33 mm, NFC, jeu complet 150 g. Kit en boîte environ 1,9 kg. 11 emplacements doubles. Pas de 15 cm par défaut, réglable pour toute taille. Rotations de 1 à 360 degrés. Bluetooth, portée d'environ 5 m. Batterie Li-Ion, charge USB-C, environ 1,5 heure. Âge 4 à 10 ans. Conçu en France. Certification CE.
-Service. Des feutres ordinaires conviennent, la batterie est remplaçable. La garantie et le service après-vente sont assurés par le distributeur.
+Caractéristiques. Robot et télécommande en bois, jetons en carton. Robot de 120 mm de diamètre, 44 mm de hauteur, 225 g. Télécommande 317 x 217 x 62 mm, 760 g. Jetons 33 x 33 mm, NFC, jeu complet 150 g. Kit en boîte environ 1,9 kg. 11 emplacements doubles. Pas de 15 cm par défaut, réglable pour toute taille. Rotations de 1 à 360 degrés. Bluetooth, portée d'environ 5 m. Batterie Li-Ion, charge USB-C, environ 1,5 heure. Âge 4 à 10 ans. Conçu et assemblé en France. Certification CE.
+Service. Des feutres ordinaires conviennent. La batterie n'est pas remplaçable par l'utilisateur. La garantie et le service après-vente sont assurés par le distributeur.
 *La référence et le prix sont fixés par le distributeur.*
 
 *[photos complémentaires dans assets/photos : 03-kit-complet, 04-console-de-commande, 05-robot-et-console, 06-robot-vue-dessus]*

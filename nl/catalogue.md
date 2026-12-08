@@ -37,7 +37,7 @@ De robot spreekt elke stap en elk commando hardop uit, in de taal die jij kiest.
 ### Al in gebruik
 Terra Numerica gebruikt PrimaSTEM al in zijn lessen. Het is een Frans centrum voor wetenschapscommunicatie in Sophia Antipolis, een project van CNRS, Inria en Université Côte d'Azur.
 
-Zonder scherm. Ontworpen in Frankrijk, certificaat CE.
+Zonder scherm. Ontworpen en geassembleerd in Frankrijk, certificaat CE.
 
 *De prijs wordt door de distributeur bepaald.*
 
@@ -47,8 +47,8 @@ Probeer de robot uit voordat je koopt: de simulator werkt rechtstreeks in de bro
 
 *In klein lettertype, onderaan:*
 Inhoud. Een bedieningspaneel, een robot en een set kartonnen commandofiches (NFC). Eén set is bedoeld voor een groepje van 2-4 kinderen. Een USB-C-kabel en oplader zitten er niet bij, elke standaard versie volstaat.
-Specificaties. Robot en paneel van hout, fiches van karton. Robot 120 mm in diameter, 44 mm hoog, 225 g. Paneel 317 x 217 x 62 mm, 760 g. Fiches 33 x 33 mm, NFC, volledige set 150 g. Kit in doos ongeveer 1,9 kg. 11 dubbele sleuven. Stap standaard 15 cm, in te stellen op elke grootte. Draaien van 1 tot 360 graden. Bluetooth ongeveer 5 m. Li-Ion-accu, opladen via USB-C, ongeveer 1,5 uur. Leeftijd 4-10 jaar. Ontworpen in Frankrijk. Certificaat CE.
-Service. Gewone stiften zijn geschikt, de accu is vervangbaar. Garantie en service worden door de distributeur verzorgd.
+Specificaties. Robot en paneel van hout, fiches van karton. Robot 120 mm in diameter, 44 mm hoog, 225 g. Paneel 317 x 217 x 62 mm, 760 g. Fiches 33 x 33 mm, NFC, volledige set 150 g. Kit in doos ongeveer 1,9 kg. 11 dubbele sleuven. Stap standaard 15 cm, in te stellen op elke grootte. Draaien van 1 tot 360 graden. Bluetooth ongeveer 5 m. Li-Ion-accu, opladen via USB-C, ongeveer 1,5 uur. Leeftijd 4-10 jaar. Ontworpen en geassembleerd in Frankrijk. Certificaat CE.
+Service. Gewone stiften zijn geschikt. De accu is niet door de gebruiker te vervangen. Garantie en service worden door de distributeur verzorgd.
 *Artikelnummer en prijs worden door de distributeur bepaald.*
 
 *[extra foto's in assets/photos: 03-kit-complet, 04-console-de-commande, 05-robot-et-console, 06-robot-vue-dessus]*
