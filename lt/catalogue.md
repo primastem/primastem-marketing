@@ -47,7 +47,7 @@ Išbandykite robotą prieš pirkdami: jo simuliatorius veikia tiesiog naršyklė
 
 *Smulkiu šriftu, apačioje:*
 Sudėtis. Valdymo pultas, robotas ir kartoninių komandų žetonų rinkinys (NFC). Vienas rinkinys skirtas 2-4 vaikų grupei. USB-C kabelis ir įkroviklis nepridedami, tinka bet kokie standartiniai.
-Techniniai duomenys. Robotas ir pultas mediniai, žetonai kartoniniai. Roboto skersmuo 120 mm, aukštis 44 mm, 225 g. Pultas 317 x 217 x 62 mm, 760 g. Žetonai 33 x 33 mm, NFC, visi kartu 150 g. Komplektas dėžutėje apie 1,9 kg. 11 dvigubų lizdų. Numatytasis žingsnis 15 cm, nustatomas bet kokiam dydžiui. Posūkiai nuo 1 iki 360 laipsnių. Bluetooth apie 5 m. Li-Ion akumuliatorius, įkrovimas per USB-C, apie 1,5 val. Amžius 4-10 metų. Sukurta ir surinkta Prancūzijoje. CE sertifikatas.
+Techniniai duomenys. Robotas ir pultas mediniai, žetonai kartoniniai. Roboto skersmuo 120 mm, aukštis 44 mm, 225 g. Pultas 317 x 217 x 62 mm, 760 g. Žetonai 33 x 33 mm, NFC, visi kartu 150 g. Komplektas dėžutėje apie 1,9 kg. 11 dvigubų lizdų. Numatytasis žingsnis 15 cm, nustatomas bet kokiam dydžiui. Posūkiai nuo 1 iki 360 laipsnių. Bluetooth apie 5 m. Du integruoti ličio jonų akumuliatoriai (vienas robote, kitas valdymo pulte), įkrovimas per USB-C, apie 1,5 val. Amžius 4-10 metų. Sukurta ir surinkta Prancūzijoje. CE sertifikatas.
 Aptarnavimas. Tinka įprasti flomasteriai. Naudotojas akumuliatoriaus pakeisti negali. Garantiją ir aptarnavimą užtikrina platintojas.
 *Prekės kodą ir kainą įrašo platintojas.*
 

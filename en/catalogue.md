@@ -47,7 +47,7 @@ Try the robot before you buy: its simulator runs right in your browser. Open the
 
 *Small print, at the bottom:*
 Contents. Control panel, robot and a set of cardboard command tiles (NFC). One kit is designed for a group of 2-4 children. A USB-C cable and charger are not included. Any standard ones will work.
-Specifications. The robot and control panel are wooden, the tiles are cardboard. Robot 120 mm in diameter, 44 mm tall, 225 g. Control panel 317 x 217 x 62 mm, 760 g. Tiles 33 x 33 mm, NFC, full set 150 g. Kit in its box about 1.9 kg. 11 double slots. Step 15 cm by default, adjustable to any size. Turns from 1 to 360 degrees. Bluetooth around 5 m. Li-Ion battery, USB-C charging, about 1.5 hours. Age 4-10 years. Designed and assembled in France. CE certified.
+Specifications. The robot and control panel are wooden, the tiles are cardboard. Robot 120 mm in diameter, 44 mm tall, 225 g. Control panel 317 x 217 x 62 mm, 760 g. Tiles 33 x 33 mm, NFC, full set 150 g. Kit in its box about 1.9 kg. 11 double slots. Step 15 cm by default, adjustable to any size. Turns from 1 to 360 degrees. Bluetooth around 5 m. Two integrated lithium-ion batteries (one in the robot, one in the control panel), USB-C charging, about 1.5 hours. Age 4-10 years. Designed and assembled in France. CE certified.
 Service. Standard markers work. The battery is not user-replaceable. Warranty and service are provided by the distributor.
 *The reference number and price are set by the distributor.*
 
