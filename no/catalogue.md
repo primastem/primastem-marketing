@@ -47,8 +47,8 @@ Prøv roboten før du kjøper: simulatoren kjører rett i nettleseren. Åpne len
 
 *Med liten skrift, nederst:*
 Innhold. Kontroll, robot og et sett med kommandobrikker i papp (NFC). Ett sett er beregnet på en gruppe på 2-4 barn. USB-C-kabel og lader følger ikke med, hvilken som helst standard variant passer.
-Spesifikasjoner. Robot og kontroll i tre, brikker i papp. Roboten er 120 mm i diameter, 44 mm høy, 225 g. Kontrollen er 317 x 217 x 62 mm, 760 g. Brikkene er 33 x 33 mm, NFC, til sammen 150 g. Komplett sett i eske rundt 1,9 kg. 11 doble spor. Steg som standard 15 cm, kan stilles til hvilken som helst størrelse. Svinger fra 1 til 360 grader. Bluetooth rundt 5 m. To innebygde litium-ion-batterier (ett i roboten, ett i kontrollpanelet), lading via USB-C, rundt 1,5 time. Alder 4-10 år. Designet og montert i Frankrike. Sertifisert med CE.
-Service. Vanlige tusjer passer. Batteriet kan ikke skiftes av brukeren. Garanti og service ivaretas av distributøren.
+Spesifikasjoner. Robot og kontroll i tre, brikker i papp. Roboten er 120 mm i diameter, 44 mm høy, rundt 220 g. Kontrollen er 317 x 217 x 62 mm, rundt 720 g. Brikkene er 33 x 33 mm, NFC, til sammen rundt 155 g. Komplett sett i eske rundt 1,8 kg. 11 doble spor. Steg som standard 15 cm, kan stilles til hvilken som helst størrelse. Svinger fra 1 til 360 grader. Bluetooth rundt 5 m. To innebygde litium-ion-batterier (ett i roboten, ett i kontrollpanelet), lading via USB-C, rundt 1,5 time. Alder 4-10 år. Designet og montert i Frankrike. Sertifisert med CE.
+Service. Vanlige tusjer passer. Batteriene kan ikke skiftes av brukeren. Garanti og service ivaretas av distributøren.
 *Artikkelnummer og pris settes av distributøren.*
 
 *[ekstra foto i assets/photos: 03-kit-complet, 04-console-de-commande, 05-robot-et-console, 06-robot-vue-dessus]*

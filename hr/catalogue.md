@@ -47,8 +47,8 @@ Isprobajte robota prije kupnje: njegov simulator radi izravno u pregledniku. Otv
 
 *Sitnim slovima, na dnu:*
 Sadržaj. Upravljačka ploča, robot i komplet kartonskih žetona naredbi (NFC). Jedan komplet namijenjen je skupini od 2-4 djece. USB-C kabel i punjač nisu uključeni. Odgovara bilo koji standardni.
-Tehnički podaci. Robot i upravljačka ploča od drva, žetoni od kartona. Robot promjera 120 mm, visine 44 mm, 225 g. Ploča 317 x 217 x 62 mm, 760 g. Žetoni 33 x 33 mm, NFC, svi zajedno 150 g. Komplet u kutiji oko 1,9 kg. 11 dvostrukih polja. Zadani korak 15 cm, podesiv na bilo koju veličinu. Okreti od 1 do 360 stupnjeva. Bluetooth oko 5 m. Dvije ugrađene litij-ionske baterije (jedna u robotu, jedna u upravljačkoj ploči), punjenje preko USB-C, oko 1,5 sati. Dob 4-10 godina. Dizajnirano i sastavljeno u Francuskoj. CE certifikat.
-Servis. Odgovaraju obični flomasteri. Korisnik ne može sam zamijeniti bateriju. Jamstvo i servis osigurava distributer.
+Tehnički podaci. Robot i upravljačka ploča od drva, žetoni od kartona. Robot promjera 120 mm, visine 44 mm, oko 220 g. Ploča 317 x 217 x 62 mm, oko 720 g. Žetoni 33 x 33 mm, NFC, svi zajedno oko 155 g. Komplet u kutiji oko 1,8 kg. 11 dvostrukih polja. Zadani korak 15 cm, podesiv na bilo koju veličinu. Okreti od 1 do 360 stupnjeva. Bluetooth oko 5 m. Dvije ugrađene litij-ionske baterije (jedna u robotu, jedna u upravljačkoj ploči), punjenje preko USB-C, oko 1,5 sati. Dob 4-10 godina. Dizajnirano i sastavljeno u Francuskoj. CE certifikat.
+Servis. Odgovaraju obični flomasteri. Korisnik ne može sam zamijeniti baterije. Jamstvo i servis osigurava distributer.
 *Kataloški broj i cijenu upisuje distributer.*
 
 *[dodatne fotografije u assets/photos: 03-kit-complet, 04-console-de-commande, 05-robot-et-console, 06-robot-vue-dessus]*

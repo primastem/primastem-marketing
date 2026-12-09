@@ -47,8 +47,8 @@ Pruebe el robot antes de comprarlo: su simulador funciona directamente en el nav
 
 *En letra pequeña, abajo:*
 Composición. Mando, robot y un juego de fichas de comandos de cartón (NFC). Un equipo está pensado para un grupo de 2 a 4 niños. El cable USB-C y el cargador no se incluyen. Sirve cualquiera estándar.
-Características. Robot y mando de madera, fichas de cartón. Robot de 120 mm de diámetro, 44 mm de altura, 225 g. Mando de 317 x 217 x 62 mm, 760 g. Fichas de 33 x 33 mm, NFC, juego completo 150 g. Kit en su caja, unos 1,9 kg. 11 ranuras dobles. Paso por defecto de 15 cm, ajustable a cualquier tamaño. Giros de 1 a 360 grados. Bluetooth de unos 5 m. Dos baterías de iones de litio integradas (una en el robot y otra en el mando), carga USB-C, alrededor de 1,5 horas. Edad 4-10 años. Diseñado y montado en Francia. Certificado CE.
-Servicio. Sirven rotuladores corrientes. El usuario no puede sustituir la batería. La garantía y el servicio los proporciona el distribuidor.
+Características. Robot y mando de madera, fichas de cartón. Robot de 120 mm de diámetro, 44 mm de altura, unos 220 g. Mando de 317 x 217 x 62 mm, unos 720 g. Fichas de 33 x 33 mm, NFC, juego completo unos 155 g. Kit en su caja, unos 1,8 kg. 11 ranuras dobles. Paso por defecto de 15 cm, ajustable a cualquier tamaño. Giros de 1 a 360 grados. Bluetooth de unos 5 m. Dos baterías de iones de litio integradas (una en el robot y otra en el mando), carga USB-C, alrededor de 1,5 horas. Edad 4-10 años. Diseñado y montado en Francia. Certificado CE.
+Servicio. Sirven rotuladores corrientes. El usuario no puede sustituir las baterías. La garantía y el servicio los proporciona el distribuidor.
 *La referencia y el precio los fija el distribuidor.*
 
 *[fotos adicionales en assets/photos: 03-kit-complet, 04-console-de-commande, 05-robot-et-console, 06-robot-vue-dessus]*

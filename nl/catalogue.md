@@ -47,8 +47,8 @@ Probeer de robot uit voordat je koopt: de simulator werkt rechtstreeks in de bro
 
 *In klein lettertype, onderaan:*
 Inhoud. Een bedieningspaneel, een robot en een set kartonnen commandofiches (NFC). Eén set is bedoeld voor een groepje van 2-4 kinderen. Een USB-C-kabel en oplader zitten er niet bij, elke standaard versie volstaat.
-Specificaties. Robot en paneel van hout, fiches van karton. Robot 120 mm in diameter, 44 mm hoog, 225 g. Paneel 317 x 217 x 62 mm, 760 g. Fiches 33 x 33 mm, NFC, volledige set 150 g. Kit in doos ongeveer 1,9 kg. 11 dubbele sleuven. Stap standaard 15 cm, in te stellen op elke grootte. Draaien van 1 tot 360 graden. Bluetooth ongeveer 5 m. Twee ingebouwde lithium-ionbatterijen (één in de robot, één in het bedieningspaneel), opladen via USB-C, ongeveer 1,5 uur. Leeftijd 4-10 jaar. Ontworpen en geassembleerd in Frankrijk. Certificaat CE.
-Service. Gewone stiften zijn geschikt. De accu is niet door de gebruiker te vervangen. Garantie en service worden door de distributeur verzorgd.
+Specificaties. Robot en paneel van hout, fiches van karton. Robot 120 mm in diameter, 44 mm hoog, ongeveer 220 g. Paneel 317 x 217 x 62 mm, ongeveer 720 g. Fiches 33 x 33 mm, NFC, volledige set ongeveer 155 g. Kit in doos ongeveer 1,8 kg. 11 dubbele sleuven. Stap standaard 15 cm, in te stellen op elke grootte. Draaien van 1 tot 360 graden. Bluetooth ongeveer 5 m. Twee ingebouwde lithium-ionbatterijen (één in de robot, één in het bedieningspaneel), opladen via USB-C, ongeveer 1,5 uur. Leeftijd 4-10 jaar. Ontworpen en geassembleerd in Frankrijk. Certificaat CE.
+Service. Gewone stiften zijn geschikt. De accu's zijn niet door de gebruiker te vervangen. Garantie en service worden door de distributeur verzorgd.
 *Artikelnummer en prijs worden door de distributeur bepaald.*
 
 *[extra foto's in assets/photos: 03-kit-complet, 04-console-de-commande, 05-robot-et-console, 06-robot-vue-dessus]*
