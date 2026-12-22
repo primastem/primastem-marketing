@@ -21,10 +21,10 @@ Roboten kjører på alle rutete kart og matter: ferdige, eller slike du skriver 
 *[foto: assets/photos/02-robot-sur-quadrillage.jpg, robot på rutenett]*
 
 ### Metodikk og opplegg følger med
-Et ferdig kurs tar deg fra det første programmet, via funksjoner, løkker, avstander og vinkler, og frem til regning. For de minste på 4-8 år finnes et eget innføringskurs på 12 økter. Alt er åpent i dokumentasjonen, så du kan se det før du bestiller. Ett sett for en gruppe på 2-4 barn: robot, trefjernkontroll og kommandobrikker i papp. Programmet setter barna sammen for hånd rett på kontrollen.
+Et ferdig kurs tar deg fra det første programmet, via funksjoner, løkker, avstander og vinkler, og frem til regning. For de minste på 4-8 år finnes et eget innføringskurs på 12 økter. Alt er åpent i dokumentasjonen, så du kan se det før du bestiller. Ett sett for en gruppe på 2-4 barn: robot, kontrollpanel i tre og kommandobrikker i papp. Programmet setter barna sammen for hånd rett på kontrollpanelet.
 
 ### Barnet finner feilen selv
-Programmet blir liggende på kontrollen, rett foran barnet. Hvis roboten kjører feil vei eller streken blir skjev, finner barnet selv det gale steget, endrer en del av programmet og prøver på nytt. Med tusj blir det enda tydeligere: feilen ser man med en gang på papiret.
+Programmet blir liggende på kontrollpanelet, rett foran barnet. Hvis roboten kjører feil vei eller streken blir skjev, finner barnet selv det gale steget, endrer en del av programmet og prøver på nytt. Med tusj blir det enda tydeligere: feilen ser man med en gang på papiret.
 
 ### Bokstaver, ord og musikk
 Roboten leser opp hvert steg og hver kommando med stemme, på språket du velger. Talen er tilgjengelig på mer enn 17 språk. Den kjører opp på et kort med et ord og uttaler det. Til sammen rundt 90 ord: hus, skog, kino. Den nevner bokstavene i alfabetet, spiller toner og leser opp regnestykker.
@@ -46,8 +46,8 @@ Prøv roboten før du kjøper: simulatoren kjører rett i nettleseren. Åpne len
 *[QR: assets/qr/simulateur-qr.svg]*
 
 *Med liten skrift, nederst:*
-Innhold. Kontroll, robot og et sett med kommandobrikker i papp (NFC). Ett sett er beregnet på en gruppe på 2-4 barn. USB-C-kabel og lader følger ikke med, hvilken som helst standard variant passer.
-Spesifikasjoner. Robot og kontroll i tre, kommandobrikker i papp. Roboten er 120 mm i diameter, 44 mm høy, rundt 220 g. Kontrollen er 317 x 217 x 62 mm, rundt 720 g. Brikkene er 33 x 33 mm, NFC, til sammen rundt 155 g. Komplett sett i eske rundt 1,8 kg. 11 doble spor. Steg som standard 15 cm, kan stilles til hvilken som helst størrelse. Svinger fra 1 til 360 grader. Bluetooth rundt 5 m. To innebygde litium-ion-batterier (ett i roboten, ett i kontrollpanelet), lading via USB-C, rundt 1,5 time. Alder 4-10 år. Designet og montert i Frankrike. Sertifisert med CE.
+Innhold. Kontrollpanel, robot og et sett med kommandobrikker i papp (NFC). Ett sett er beregnet på en gruppe på 2-4 barn. USB-C-kabel og lader følger ikke med, hvilken som helst standard variant passer.
+Spesifikasjoner. Robot og kontrollpanel i tre, kommandobrikker i papp. Roboten er 120 mm i diameter, 44 mm høy, rundt 220 g. Kontrollpanelet er 317 x 217 x 62 mm, rundt 720 g. Brikkene er 33 x 33 mm, NFC, til sammen rundt 155 g. Komplett sett i eske rundt 1,8 kg. 11 doble spor. Steg som standard 15 cm, kan stilles til hvilken som helst størrelse. Svinger fra 1 til 360 grader. Bluetooth rundt 5 m. To innebygde litium-ion-batterier (ett i roboten, ett i kontrollpanelet), lading via USB-C, rundt 1,5 time. Alder 4-10 år. Designet og montert i Frankrike. Sertifisert med CE.
 Service. Vanlige tusjer passer. Batteriene kan ikke skiftes av brukeren. Garanti og service ivaretas av distributøren.
 *Artikkelnummer og pris settes av distributøren.*
 
