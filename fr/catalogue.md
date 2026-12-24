@@ -21,10 +21,10 @@ Le robot se déplace sur n'importe quelle carte ou tapis quadrillé : prêts à 
 *[photo : assets/photos/02-robot-sur-quadrillage.jpg, le robot sur le quadrillage]*
 
 ### La méthode et les scénarios sont déjà fournis
-Un parcours clé en main mène du premier programme aux fonctions, boucles, distances et angles, jusqu'à l'arithmétique. Pour les plus jeunes de 4 à 8 ans, un cours d'introduction de 12 séances est proposé à part. Tout est consultable en ligne dans la documentation, avant de commander. Un seul kit pour un groupe de 2 à 4 enfants : le robot, une télécommande en bois et des jetons de commande en carton. Les enfants assemblent le programme à la main, directement sur la télécommande.
+Un parcours clé en main mène du premier programme aux fonctions, boucles, distances et angles, jusqu'à l'arithmétique. Pour les plus jeunes de 4 à 8 ans, un cours d'introduction de 12 séances est proposé à part. Tout est consultable en ligne dans la documentation, avant de commander. Un seul kit pour un groupe de 2 à 4 enfants : le robot, un tableau de contrôle en bois et des jetons de commande en carton. Les enfants assemblent le programme à la main, directement sur le tableau de contrôle.
 
 ### L'enfant trouve son erreur lui-même
-Le programme reste sur la télécommande, sous les yeux de l'enfant. Si le robot part au mauvais endroit ou si le tracé sort de travers, l'enfant repère lui-même l'étape fausse, modifie une partie du programme et réessaie. Avec le feutre, c'est encore plus parlant : l'erreur se voit aussitôt sur le papier.
+Le programme reste sur le tableau de contrôle, sous les yeux de l'enfant. Si le robot part au mauvais endroit ou si le tracé sort de travers, l'enfant repère lui-même l'étape fausse, modifie une partie du programme et réessaie. Avec le feutre, c'est encore plus parlant : l'erreur se voit aussitôt sur le papier.
 
 ### Lettres, mots et musique
 Le robot annonce à voix haute chaque pas et chaque commande, dans la langue de votre choix. La synthèse vocale est disponible dans plus de 17 langues. Il s'arrête sur une carte portant un mot et le prononce. Environ 90 mots en tout : maison, forêt, cinéma. Il nomme les lettres de l'alphabet, joue des notes et énonce les opérations.
@@ -46,8 +46,8 @@ Essayez le robot avant de l'acheter : son simulateur fonctionne directement dans
 *[QR : assets/qr/simulateur-qr.svg]*
 
 *En petits caractères, en bas :*
-Contenu. Une télécommande, un robot et un jeu de jetons de commande en carton (NFC). Un kit est prévu pour un groupe de 2 à 4 enfants. Le câble USB-C et le chargeur ne sont pas inclus, n'importe quels modèles standard conviennent.
-Caractéristiques. Robot et télécommande en bois, jetons en carton. Robot de 120 mm de diamètre, 44 mm de hauteur, environ 220 g. Télécommande 317 x 217 x 62 mm, environ 720 g. Jetons 33 x 33 mm, NFC, jeu complet environ 155 g. Kit en boîte environ 1,8 kg. 11 emplacements doubles. Pas de 15 cm par défaut, réglable pour toute taille. Rotations de 1 à 360 degrés. Bluetooth, portée d'environ 5 m. Deux batteries lithium-ion intégrées (une dans le robot, une dans la télécommande), charge USB-C, environ 1,5 heure. Âge 4 à 10 ans. Conçu et assemblé en France. Certification CE.
+Contenu. Un tableau de contrôle, un robot et un jeu de jetons de commande en carton (NFC). Un kit est prévu pour un groupe de 2 à 4 enfants. Le câble USB-C et le chargeur ne sont pas inclus, n'importe quels modèles standard conviennent.
+Caractéristiques. Robot et tableau de contrôle en bois, jetons en carton. Robot de 120 mm de diamètre, 44 mm de hauteur, environ 220 g. Tableau de contrôle 317 x 217 x 62 mm, environ 720 g. Jetons 33 x 33 mm, NFC, jeu complet environ 155 g. Kit en boîte environ 1,8 kg. 11 emplacements doubles. Pas de 15 cm par défaut, réglable pour toute taille. Rotations de 1 à 360 degrés. Bluetooth, portée d'environ 5 m. Deux batteries lithium-ion intégrées (une dans le robot, une dans le tableau de contrôle), charge USB-C, environ 1,5 heure. Âge 4 à 10 ans. Conçu et assemblé en France. Certification CE.
 Service. Des feutres ordinaires conviennent. Les batteries ne sont pas remplaçables par l'utilisateur. La garantie et le service après-vente sont assurés par le distributeur.
 *La référence et le prix sont fixés par le distributeur.*
 

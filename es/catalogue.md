@@ -21,10 +21,10 @@ El robot circula sobre cualquier mapa o alfombra cuadriculada: ya hechos o los q
 *[foto: assets/photos/02-robot-sur-quadrillage.jpg, robot sobre la cuadrícula]*
 
 ### La metodología y los escenarios ya vienen incluidos
-Un curso listo para usar lleva desde el primer programa, pasando por funciones, bucles, distancias y ángulos, hasta la aritmética. Aparte, para los más pequeños de 4 a 8 años hay un curso introductorio de 12 sesiones. Todo está disponible en la documentación, se puede consultar antes de hacer el pedido. Un equipo para un grupo de 2 a 4 niños: el robot, un mando de madera y las fichas de comandos de cartón. Los niños arman el programa con sus manos directamente en el mando.
+Un curso listo para usar lleva desde el primer programa, pasando por funciones, bucles, distancias y ángulos, hasta la aritmética. Aparte, para los más pequeños de 4 a 8 años hay un curso introductorio de 12 sesiones. Todo está disponible en la documentación, se puede consultar antes de hacer el pedido. Un equipo para un grupo de 2 a 4 niños: el robot, un tablero de madera y las fichas de comandos de cartón. Los niños arman el programa con sus manos directamente en el tablero.
 
 ### El propio niño encuentra el error
-El programa permanece en el mando, a la vista del niño. Si el robot toma el camino equivocado o la línea sale torcida, el niño mismo encuentra el paso incorrecto, cambia parte del programa y vuelve a intentarlo. Con el rotulador resulta aún más visual: el error se ve enseguida en el papel.
+El programa permanece en el tablero, a la vista del niño. Si el robot toma el camino equivocado o la línea sale torcida, el niño mismo encuentra el paso incorrecto, cambia parte del programa y vuelve a intentarlo. Con el rotulador resulta aún más visual: el error se ve enseguida en el papel.
 
 ### Letras, palabras y música
 El robot pronuncia en voz alta cada paso y cada comando, en el idioma que usted elija. La locución está disponible en más de 17 idiomas. Sube a una tarjeta con una palabra y la pronuncia. En total, unas 90 palabras: casa, bosque, cine. Nombra las letras del alfabeto, reproduce notas y pronuncia operaciones aritméticas.
@@ -46,8 +46,8 @@ Pruebe el robot antes de comprarlo: su simulador funciona directamente en el nav
 *[QR: assets/qr/simulateur-qr.svg]*
 
 *En letra pequeña, abajo:*
-Composición. Mando, robot y un juego de fichas de comandos de cartón (NFC). Un equipo está pensado para un grupo de 2 a 4 niños. El cable USB-C y el cargador no se incluyen. Sirve cualquiera estándar.
-Características. Robot y mando de madera, fichas de cartón. Robot de 120 mm de diámetro, 44 mm de altura, unos 220 g. Mando de 317 x 217 x 62 mm, unos 720 g. Fichas de 33 x 33 mm, NFC, juego completo unos 155 g. Kit en su caja, unos 1,8 kg. 11 ranuras dobles. Paso por defecto de 15 cm, ajustable a cualquier tamaño. Giros de 1 a 360 grados. Bluetooth de unos 5 m. Dos baterías de iones de litio integradas (una en el robot y otra en el mando), carga USB-C, alrededor de 1,5 horas. Edad 4-10 años. Diseñado y montado en Francia. Certificado CE.
+Composición. Tablero, robot y un juego de fichas de comandos de cartón (NFC). Un equipo está pensado para un grupo de 2 a 4 niños. El cable USB-C y el cargador no se incluyen. Sirve cualquiera estándar.
+Características. Robot y tablero de madera, fichas de cartón. Robot de 120 mm de diámetro, 44 mm de altura, unos 220 g. Tablero de 317 x 217 x 62 mm, unos 720 g. Fichas de 33 x 33 mm, NFC, juego completo unos 155 g. Kit en su caja, unos 1,8 kg. 11 ranuras dobles. Paso por defecto de 15 cm, ajustable a cualquier tamaño. Giros de 1 a 360 grados. Bluetooth de unos 5 m. Dos baterías de iones de litio integradas (una en el robot y otra en el tablero), carga USB-C, alrededor de 1,5 horas. Edad 4-10 años. Diseñado y montado en Francia. Certificado CE.
 Servicio. Sirven rotuladores corrientes. El usuario no puede sustituir las baterías. La garantía y el servicio los proporciona el distribuidor.
 *La referencia y el precio los fija el distribuidor.*
 
