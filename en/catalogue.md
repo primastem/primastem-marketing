@@ -1,6 +1,6 @@
 *Page text for the catalog, EN. Italics and [brackets]: notes for the layout designer, not for the catalog. Everything else is printed, top to bottom.*
 
-*[logo at the top: assets/logo/light.svg on a light background, dark.svg on a dark one, black/white.svg for single-colour print]*
+*[logo at the top: assets/logo/light.svg on a light background, dark.svg on a dark one, black/white.svg for single-color print]*
 
 # From a maze at 4 to a spiral at 10
 ## Coding, logic and maths with no screen
@@ -35,7 +35,7 @@ The robot speaks every step and every command aloud, in the language you choose.
 10+: the same robot is programmed from Scratch.
 
 ### Already in use
-Terra Numerica already uses PrimaSTEM in its sessions. It is a French science outreach centre in Sophia Antipolis, a project of CNRS, Inria and Université Côte d'Azur.
+Terra Numerica already uses PrimaSTEM in its sessions. It is a French science outreach center in Sophia Antipolis, a project of CNRS, Inria and Université Côte d'Azur.
 
 No screen. Designed and assembled in France, CE certified.
 
