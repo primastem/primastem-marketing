@@ -21,7 +21,7 @@ Der Roboter fährt über beliebige karierte Karten und Matten: über fertige ode
 *[Foto: assets/photos/02-robot-sur-quadrillage.jpg, Roboter auf dem Raster]*
 
 ### Methodik und Unterrichtsentwürfe sind bereits dabei
-Ein fertiger Kurs führt vom ersten Programm über Funktionen, Schleifen, Abstände und Winkel bis hin zur Arithmetik. Eigens für die Jüngeren von 4-8 Jahren gibt es einen Einführungskurs aus 12 Einheiten. Alles ist in der Dokumentation offen einsehbar, schon vor der Bestellung. Ein Set für eine Gruppe von 2-4 Kindern: Roboter, Steuerboard aus Holz und Befehlskarten aus Pappe. Das Programm bauen die Kinder mit den Händen direkt auf dem Steuerboard zusammen.
+Ein fertiger Kurs führt vom ersten Programm über Funktionen, Schleifen, Abstände und Winkel bis hin zur Arithmetik. Eigens für die Jüngeren von 4-8 Jahren gibt es einen Einführungskurs aus 12 Einheiten. Alles ist in der Dokumentation offen einsehbar, schon vor der Bestellung. Ein Set für eine Gruppe von 2-4 Kindern: Roboter, Steuerboard aus Holz und Befehls-Tokens aus Pappe. Das Programm bauen die Kinder mit den Händen direkt auf dem Steuerboard zusammen.
 
 ### Den Fehler findet das Kind selbst
 Das Programm bleibt auf dem Steuerboard, vor den Augen des Kindes. Fährt der Roboter in die falsche Richtung oder wird die Linie krumm, findet das Kind selbst den falschen Schritt, ändert einen Teil des Programms und versucht es erneut. Mit dem Filzstift ist das noch anschaulicher: Der Fehler ist sofort auf dem Papier zu sehen.
@@ -46,8 +46,8 @@ Testen Sie den Roboter vor dem Kauf: Sein Simulator läuft direkt im Browser. Ö
 *[QR: assets/qr/simulateur-qr.svg]*
 
 *In kleiner Schrift, unten:*
-Lieferumfang. Steuerboard, Roboter und ein Satz Befehlskarten aus Pappe (NFC). Ein Set ist für eine Gruppe von 2-4 Kindern ausgelegt. USB-C-Kabel und Ladegerät sind nicht enthalten, jedes handelsübliche passt.
-Technische Daten. Roboter und Steuerboard aus Holz, Karten aus Pappe. Roboter 120 mm im Durchmesser, 44 mm hoch, etwa 220 g. Steuerboard 317 x 217 x 62 mm, etwa 720 g. Karten 33 x 33 mm, NFC, kompletter Satz etwa 155 g. Set im Karton etwa 1,8 kg. 11 Doppelslots. Schrittweite voreingestellt 15 cm, auf jede Größe einstellbar. Drehungen von 1 bis 360 Grad. Bluetooth etwa 5 m. Zwei fest eingebaute Lithium-Ionen-Akkus (einer im Roboter, einer im Steuerboard), Laden über USB-C, etwa 1,5 Stunden. Alter 4-10 Jahre. In Frankreich entwickelt und montiert. Zertifiziert nach CE.
+Lieferumfang. Steuerboard, Roboter und ein Satz Befehls-Tokens aus Pappe (NFC). Ein Set ist für eine Gruppe von 2-4 Kindern ausgelegt. USB-C-Kabel und Ladegerät sind nicht enthalten, jedes handelsübliche passt.
+Technische Daten. Roboter und Steuerboard aus Holz, Tokens aus Pappe. Roboter 120 mm im Durchmesser, 44 mm hoch, etwa 220 g. Steuerboard 317 x 217 x 62 mm, etwa 720 g. Tokens 33 x 33 mm, NFC, kompletter Satz etwa 155 g. Set im Karton etwa 1,8 kg. 11 Doppelslots. Schrittweite voreingestellt 15 cm, auf jede Größe einstellbar. Drehungen von 1 bis 360 Grad. Bluetooth etwa 5 m. Zwei fest eingebaute Lithium-Ionen-Akkus (einer im Roboter, einer im Steuerboard), Laden über USB-C, etwa 1,5 Stunden. Alter 4-10 Jahre. In Frankreich entwickelt und montiert. Zertifiziert nach CE.
 Service. Es passen gewöhnliche Filzstifte. Die Akkus sind vom Benutzer nicht austauschbar. Garantie und Service stellt der Distributor sicher.
 *Artikelnummer und Preis legt der Distributor fest.*
 
