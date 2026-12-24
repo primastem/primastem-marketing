@@ -21,10 +21,10 @@ Il robot si muove su qualsiasi mappa o tappeto a quadretti: pronti all'uso oppur
 *[foto: assets/photos/02-robot-sur-quadrillage.jpg, robot sulla griglia]*
 
 ### Metodologia e attività già incluse
-Il percorso pronto all'uso accompagna dal primo programma attraverso funzioni, cicli, distanze e angoli fino all'aritmetica. Per i più piccoli, dai 4 agli 8 anni, c'è un corso introduttivo a parte di 12 lezioni. Tutto è disponibile nella documentazione e si può consultare prima di ordinare. Un solo kit per un gruppo di 2-4 bambini: il robot, una console di legno e le tessere comando di cartone. I bambini compongono il programma con le proprie mani direttamente sulla console.
+Il percorso pronto all'uso accompagna dal primo programma attraverso funzioni, cicli, distanze e angoli fino all'aritmetica. Per i più piccoli, dai 4 agli 8 anni, c'è un corso introduttivo a parte di 12 lezioni. Tutto è disponibile nella documentazione e si può consultare prima di ordinare. Un solo kit per un gruppo di 2-4 bambini: il robot, una pulsantiera di legno e le tessere comando di cartone. I bambini compongono il programma con le proprie mani direttamente sulla pulsantiera.
 
 ### L'errore lo trova il bambino stesso
-Il programma resta sulla console, sotto gli occhi del bambino. Se il robot va nella direzione sbagliata o la linea esce storta, il bambino individua da solo il passo errato, modifica una parte del programma e riprova. Con il pennarello è ancora più evidente: l'errore si vede subito sul foglio.
+Il programma resta sulla pulsantiera, sotto gli occhi del bambino. Se il robot va nella direzione sbagliata o la linea esce storta, il bambino individua da solo il passo errato, modifica una parte del programma e riprova. Con il pennarello è ancora più evidente: l'errore si vede subito sul foglio.
 
 ### Lettere, parole e musica
 Il robot enuncia a voce ogni passo e ogni comando, nella lingua che hai scelto. La voce è disponibile in oltre 17 lingue. Sale su una carta con una parola e la pronuncia. In tutto circa 90 parole: casa, bosco, cinema. Nomina le lettere dell'alfabeto, riproduce le note ed enuncia l'aritmetica.
@@ -46,8 +46,8 @@ Prova il robot prima di acquistarlo: il suo simulatore funziona direttamente nel
 *[QR: assets/qr/simulateur-qr.svg]*
 
 *In caratteri piccoli, in basso:*
-Composizione. La console, il robot e un set di tessere comando di cartone (NFC). Un kit è pensato per un gruppo di 2-4 bambini. Il cavo USB-C e il caricabatterie non sono inclusi, vanno bene quelli standard.
-Caratteristiche. Robot e console in legno, tessere in cartone. Robot di 120 mm di diametro, 44 mm di altezza, circa 220 g. Console 317 x 217 x 62 mm, circa 720 g. Tessere 33 x 33 mm, NFC, set completo circa 155 g. Kit in scatola circa 1,8 kg. 11 slot doppi. Passo di default 15 cm, regolabile su qualsiasi dimensione. Rotazioni da 1 a 360 gradi. Bluetooth circa 5 m. Due batterie agli ioni di litio integrate (una nel robot, una nella console), ricarica USB-C, circa 1,5 ore. Età 4-10 anni. Progettato e assemblato in Francia. Certificazione CE.
+Composizione. La pulsantiera, il robot e un set di tessere comando di cartone (NFC). Un kit è pensato per un gruppo di 2-4 bambini. Il cavo USB-C e il caricabatterie non sono inclusi, vanno bene quelli standard.
+Caratteristiche. Robot e pulsantiera in legno, tessere in cartone. Robot di 120 mm di diametro, 44 mm di altezza, circa 220 g. Pulsantiera 317 x 217 x 62 mm, circa 720 g. Tessere 33 x 33 mm, NFC, set completo circa 155 g. Kit in scatola circa 1,8 kg. 11 slot doppi. Passo di default 15 cm, regolabile su qualsiasi dimensione. Rotazioni da 1 a 360 gradi. Bluetooth circa 5 m. Due batterie agli ioni di litio integrate (una nel robot, una nella pulsantiera), ricarica USB-C, circa 1,5 ore. Età 4-10 anni. Progettato e assemblato in Francia. Certificazione CE.
 Assistenza. Vanno bene i normali pennarelli. Le batterie non sono sostituibili dall'utente. Garanzia e assistenza sono fornite dal distributore.
 *Codice articolo e prezzo vengono stabiliti dal distributore.*
 

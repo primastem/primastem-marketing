@@ -21,10 +21,10 @@ De robot rijdt over elke geruite kaart of mat: kant-en-klaar of een die je zelf 
 *[foto: assets/photos/02-robot-sur-quadrillage.jpg, robot op een raster]*
 
 ### Methodiek en scenario's zitten er al bij
-De kant-en-klare cursus leidt van het eerste programma via functies, lussen, afstanden en hoeken naar rekenen. Apart voor de jongsten van 4-8 jaar is er een inleidende cursus van 12 lessen. Alles staat open in de documentatie, je kunt het bekijken voordat je bestelt. Eén set voor een groepje van 2-4 kinderen: een robot, een houten bedieningspaneel en kartonnen commandofiches. Het programma stellen de kinderen met de hand samen, gewoon op het paneel.
+De kant-en-klare cursus leidt van het eerste programma via functies, lussen, afstanden en hoeken naar rekenen. Apart voor de jongsten van 4-8 jaar is er een inleidende cursus van 12 lessen. Alles staat open in de documentatie, je kunt het bekijken voordat je bestelt. Eén set voor een groepje van 2-4 kinderen: een robot, een houten bediening en kartonnen commandokaartjes. Het programma stellen de kinderen met de hand samen, gewoon op de bediening.
 
 ### Het kind vindt de fout zelf
-Het programma blijft op het paneel staan, voor de ogen van het kind. Als de robot de verkeerde kant op rijdt of de lijn scheef uitvalt, vindt het kind zelf de foute stap, past een deel van het programma aan en probeert opnieuw. Met een stift is het nog duidelijker: de fout zie je meteen op papier.
+Het programma blijft op de bediening staan, voor de ogen van het kind. Als de robot de verkeerde kant op rijdt of de lijn scheef uitvalt, vindt het kind zelf de foute stap, past een deel van het programma aan en probeert opnieuw. Met een stift is het nog duidelijker: de fout zie je meteen op papier.
 
 ### Letters, woorden en muziek
 De robot spreekt elke stap en elk commando hardop uit, in de taal die jij kiest. De spraak is in meer dan 17 talen beschikbaar. Hij rijdt op een kaartje met een woord en zegt het. In totaal zo'n 90 woorden: huis, bos, bioscoop. Hij noemt de letters van het alfabet, speelt noten en spreekt rekensommen uit.
@@ -46,8 +46,8 @@ Probeer de robot uit voordat je koopt: de simulator werkt rechtstreeks in de bro
 *[QR: assets/qr/simulateur-qr.svg]*
 
 *In klein lettertype, onderaan:*
-Inhoud. Een bedieningspaneel, een robot en een set kartonnen commandofiches (NFC). Eén set is bedoeld voor een groepje van 2-4 kinderen. Een USB-C-kabel en oplader zitten er niet bij, elke standaard versie volstaat.
-Specificaties. Robot en paneel van hout, fiches van karton. Robot 120 mm in diameter, 44 mm hoog, ongeveer 220 g. Paneel 317 x 217 x 62 mm, ongeveer 720 g. Fiches 33 x 33 mm, NFC, volledige set ongeveer 155 g. Kit in doos ongeveer 1,8 kg. 11 dubbele sleuven. Stap standaard 15 cm, in te stellen op elke grootte. Draaien van 1 tot 360 graden. Bluetooth ongeveer 5 m. Twee ingebouwde lithium-ionbatterijen (één in de robot, één in het bedieningspaneel), opladen via USB-C, ongeveer 1,5 uur. Leeftijd 4-10 jaar. Ontworpen en geassembleerd in Frankrijk. Certificaat CE.
+Inhoud. Een bediening, een robot en een set kartonnen commandokaartjes (NFC). Eén set is bedoeld voor een groepje van 2-4 kinderen. Een USB-C-kabel en oplader zitten er niet bij, elke standaard versie volstaat.
+Specificaties. Robot en bediening van hout, kaartjes van karton. Robot 120 mm in diameter, 44 mm hoog, ongeveer 220 g. Bediening 317 x 217 x 62 mm, ongeveer 720 g. Kaartjes 33 x 33 mm, NFC, volledige set ongeveer 155 g. Kit in doos ongeveer 1,8 kg. 11 dubbele sleuven. Stap standaard 15 cm, in te stellen op elke grootte. Draaien van 1 tot 360 graden. Bluetooth ongeveer 5 m. Twee ingebouwde lithium-ionbatterijen (één in de robot, één in de bediening), opladen via USB-C, ongeveer 1,5 uur. Leeftijd 4-10 jaar. Ontworpen en geassembleerd in Frankrijk. Certificaat CE.
 Service. Gewone stiften zijn geschikt. De accu's zijn niet door de gebruiker te vervangen. Garantie en service worden door de distributeur verzorgd.
 *Artikelnummer en prijs worden door de distributeur bepaald.*
 
