@@ -14,20 +14,20 @@ Eén robot groeit mee met het kind van 4 tot 10 jaar en daarna. De jongsten lere
 Steek er een stift in en de robot tekent op papier een spiraal of een ingewikkelde figuur, terwijl hij onderweg hoeken en afstanden berekent. Een gewone rijdende robot zonder scherm haalt zo'n precisie niet. Het kind ziet het resultaat van zijn programma rechtstreeks op het blad.
 
 ### Eén robot in plaats van meerdere aankopen
-Programmeren, tekenen, meetkunde, spraak en een kant-en-klare methodiek zitten in de basisset. Waar je normaal meerdere robots voor verschillende leeftijden aanhoudt of betaalde sets bijkoopt voor één robot, dekt hier één robot alles, zonder bij te betalen.
+Programmeren, tekenen, meetkunde, spraak en een kant-en-klare methodiek zitten in de basisset. Waar u normaal meerdere robots voor verschillende leeftijden aanhoudt of betaalde sets bijkoopt voor één robot, dekt hier één robot alles, zonder bij te betalen.
 
-### Werkt met wat je al hebt
-De robot rijdt over elke geruite kaart of mat: kant-en-klaar of een die je zelf afdrukt of tekent. Iets van het merk kopen hoeft niet. De stap is in te stellen op elke vakgrootte, standaard 15 cm.
+### Werkt met wat u al hebt
+De robot rijdt over elke geruite kaart of mat: kant-en-klaar of een die u zelf afdrukt of tekent. Iets van het merk kopen hoeft niet. De stap is in te stellen op elke vakgrootte, standaard 15 cm.
 *[foto: assets/photos/02-robot-sur-quadrillage.jpg, robot op een raster]*
 
 ### Methodiek en scenario's zitten er al bij
-De kant-en-klare cursus leidt van het eerste programma via functies, lussen, afstanden en hoeken naar rekenen. Apart voor de jongsten van 4-8 jaar is er een inleidende cursus van 12 lessen. Alles staat open in de documentatie, je kunt het bekijken voordat je bestelt. Eén set voor een groepje van 2-4 kinderen: een robot, een houten bediening en kartonnen commandokaartjes. Het programma stellen de kinderen met de hand samen, gewoon op de bediening.
+De kant-en-klare cursus leidt van het eerste programma via functies, lussen, afstanden en hoeken naar rekenen. Apart voor de jongsten van 4-8 jaar is er een inleidende cursus van 12 lessen. Alles staat open in de documentatie, u kunt het bekijken voordat u bestelt. Eén set voor een groepje van 2-4 kinderen: een robot, een houten bediening en kartonnen commandokaartjes. Het programma stellen de kinderen met de hand samen, gewoon op de bediening.
 
 ### Het kind vindt de fout zelf
-Het programma blijft op de bediening staan, voor de ogen van het kind. Als de robot de verkeerde kant op rijdt of de lijn scheef uitvalt, vindt het kind zelf de foute stap, past een deel van het programma aan en probeert opnieuw. Met een stift is het nog duidelijker: de fout zie je meteen op papier.
+Het programma blijft op de bediening staan, voor de ogen van het kind. Als de robot de verkeerde kant op rijdt of de lijn scheef uitvalt, vindt het kind zelf de foute stap, past een deel van het programma aan en probeert opnieuw. Met een stift is het nog duidelijker: de fout ziet u meteen op papier.
 
 ### Letters, woorden en muziek
-De robot spreekt elke stap en elk commando hardop uit, in de taal die jij kiest. De spraak is in meer dan 17 talen beschikbaar. Hij rijdt op een kaartje met een woord en zegt het. In totaal zo'n 90 woorden: huis, bos, bioscoop. Hij noemt de letters van het alfabet, speelt noten en spreekt rekensommen uit.
+De robot spreekt elke stap en elk commando hardop uit, in de taal die u kiest. De spraak is in meer dan 17 talen beschikbaar. Hij rijdt op een kaartje met een woord en zegt het. In totaal zo'n 90 woorden: huis, bos, bioscoop. Hij noemt de letters van het alfabet, speelt noten en spreekt rekensommen uit.
 
 ### Van 4 tot 10+, één robot
 4-7 jaar (onderbouw van de basisschool): verplaatsingen en draaien, doolhoven, reeksen, lussen.
@@ -41,7 +41,7 @@ Zonder scherm. Ontworpen en geassembleerd in Frankrijk, certificaat CE.
 
 *De prijs wordt door de distributeur bepaald.*
 
-Probeer de robot uit voordat je koopt: de simulator werkt rechtstreeks in de browser. Open de link of richt je camera op de QR-code:
+Probeer de robot uit voordat u koopt: de simulator werkt rechtstreeks in de browser. Open de link of richt uw camera op de QR-code:
 **simulator.primastem.com**
 *[QR: assets/qr/simulateur-qr.svg]*
 
