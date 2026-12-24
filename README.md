@@ -60,4 +60,4 @@ Each comes as SVG (vector, best for print) and PNG (3000 px wide, 300 dpi, trans
 Brand color: green `#5AA02C`.
 
 ---
-_Last updated: 2026-12-24 17:05 UTC._
+_Last updated: 2026-12-24 18:27 UTC._
